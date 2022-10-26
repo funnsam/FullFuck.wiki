@@ -8,7 +8,7 @@ You should have basic knowledge of coding. For example PATH and other stuff is a
 ## Installing FullFuck
 Download the proper executable at [here](https://github.com/funnsam/FullFuck/releases/latest)
 
-(Optionally you can build it yourself by cloning and run make.bat or make.sh, or use the branch [at here](https://github.com/funnsam/FullFuck/tree/main-emm312) to use Makefile to build. Note: this branch might not be the most updated one)
+Or optionally you can build it yourself by cloning and running make (You need build-essential)
 
 After that, you can add the executable to PATH.
 
