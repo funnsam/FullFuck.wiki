@@ -12,5 +12,5 @@ Download the proper executable at [here](https://github.com/funnsam/FullFuck/rel
 
 After that, you can add the executable to PATH.
 
-## Syntax
+# Syntax
 See [here](https://github.com/funnsam/FullFuck/wiki/Basic-syntax)
