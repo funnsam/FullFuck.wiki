@@ -16,3 +16,6 @@
 ?>              will push a register to the stack
 $               will get the current loop counter (loop counter counts down to 1)
 ```
+
+## More on port names
+See [here](https://github.com/ModPunchtree/URCL/releases/download/V1.5.0/URCL.V1.5.0.pdf)
