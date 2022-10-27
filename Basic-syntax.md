@@ -5,6 +5,7 @@
 +               will add one to the register
 -               will minus one to the register
 []              will loop the content inside [] forever
+?[]             will loop the content inside [] for the value in register, also skips if register is 0
 0nn[]           will loop the content inside [] for nn times, also skips if register is 0
 >               will output the ASCII from the register
 0nn>            will output the register to URCL port nn
